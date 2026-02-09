@@ -1,0 +1,20 @@
+server:
+  port: 3333
+  servlet:
+    context-path: /server
+spring:
+  application:
+    name: server-test
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    jdbc-url: jdbc:mysql://110.110.110.100:3306/xujing?useSSL=false
+    username: root
+    password: 123456
+
+logging:
+  file:
+    name: spring_log.log
+    path: ./log
+  config: classpath:logback-spring.xml
+  level:
+    com.jing.servertest.mapper: DEBUG
